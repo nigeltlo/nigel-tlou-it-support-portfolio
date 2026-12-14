@@ -1,0 +1,177 @@
+
+Give me a more detailed explanation of thus i cant do it Create your first folder
+1. Open your GitHub repository.
+2. Tap Add file.
+3. Select Create new file.
+4. In the filename field, enter:
+No problem, Nigel. Let's slow down. I'll explain exactly where to tap on your Android phone. We'll do this together, one screen at a time.
+
+You don't need any programming experience to do this.
+
+Step 3: Create your first GitHub folder
+Our first folder will be called:
+
+01-IT-Help-Desk
+
+Inside it, we'll create a file called README.md.
+
+Step 1 – Open your repository
+Open Chrome on your Android phone.
+
+Go to GitHub.
+
+Sign in if necessary.
+
+Tap your profile picture (usually at the top).
+
+Find and tap Your repositories.
+
+Tap nigel-tlou-it-support-portfolio.
+
+You should now see your portfolio homepage and your README.md file.
+
+(android) webview 사용하기 – 이것 저것 하는 블로그 – blog
+
+Step 2 – Find the Add file button
+On your repository homepage:
+
+Look above the list of files.
+
+Find a button labelled Add file.
+
+Tap it once.
+
+A small menu should appear.
+
+Select Create new file.
+
+How to Use GitHub
+
+If you cannot see Add file, try rotating your phone horizontally or opening Chrome's three-dot menu and selecting Desktop site.
+
+Step 3 – Enter the folder name
+This is the most important part.
+
+When the new file editor opens, you should see a field labelled something like:
+
+Name your file...
+
+Tap inside that field.
+
+Type or paste this EXACTLY:
+
+Filename
+
+01-IT-Help-Desk/README.md
+
+Notice the forward slash / between the folder name and README.md.
+
+What does this mean?
+
+01-IT-Help-Desk is the folder we're creating.
+
+/ separates the folder from the file.
+
+README.md is the document that will live inside that folder.
+
+GitHub automatically creates the folder when you create a file using this path.
+
+Step 4 – Add the document content
+Below the filename, you'll see a large editing area.
+
+Tap inside it and paste this:
+
+Content to paste
+
+Copy the text below.
+
+Step 5 – Save your folder
+Scroll down the page.
+
+Find the green Commit changes button.
+
+Tap it.
+
+If asked for a commit message, enter:
+
+Create IT Help Desk project folder
+
+Select Commit directly to the main branch if that option appears.
+
+Tap Commit changes again to confirm.
+
+O que é o GitHub? O guia definitivo | DataCamp
+
+Expected result
+You should return to your repository and see a folder called:
+
+01-IT-Help-Desk
+
+When you open it, you should find README.md.
+
+Let's do this together
+I don't want you to get lost by trying all five steps at once.
+
+Where are you currently?
+
+
+I'm on my GitHub repository homepage.
+
+I've found Add file.
+
+I'm on the Create new file page.
+
+I've entered the filename.
+
+I've pasted the document but haven't saved.
+
+I've completed everything successfully.
+
+I cannot find the buttons you're describing.
+You can also send me a screenshot of your current GitHub screen. I'll identify exactly where you need to tap next.
+
+I can't copy what's in the box
+No problem, Nigel. Let's make it easier. You don't need to copy from the box. I'll put the text below in a simple format.
+
+1. Long-press the text below, then choose Select all and Copy.
+
+Project 01 – IT Help Desk Support System
+Project Overview
+This project involves designing a basic IT Help Desk system for a fictional company with 25 employees.
+
+Objectives
+Record technical support requests.
+
+Categorise IT problems.
+
+Assign priority levels.
+
+Track ticket statuses.
+
+Document troubleshooting procedures.
+
+Record resolutions.
+
+Tools
+Google Sheets
+
+Google Docs
+
+GitHub
+
+Skills Being Developed
+First-line IT support
+
+Technical troubleshooting
+
+Incident management
+
+IT documentation
+
+Customer service
+
+Project Status
+In Progress
+
+Evidence
+Project spreadsheets, troubleshooting reports and practical exercises will be added here as they are completely. This
