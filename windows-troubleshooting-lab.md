@@ -1,63 +1,27 @@
-# Windows Troubleshooting Practical Lab
+## Practical Exercise 01: Android Network Diagnostics
 
-## Lab Objective
-Demonstrate basic Windows troubleshooting procedures and diagnostic commands.
+### Device Network Observations
 
-## 1. System Information
-Command:
-`systeminfo`
+- Network Operator: Telkom
+- Network Technology: 4G LTE
+- Signal Strength: -76 dBm
+- Signal Quality: Good
+- IPv4 Address: 10.190.227.223
 
-Purpose:
-Displays Windows operating system and hardware information.
+### Technical Analysis
 
-## 2. Network Configuration
-Command:
-`ipconfig /all`
+The device was connected to a 4G mobile network.
 
-Purpose:
-Displays IP addresses, DNS servers, DHCP settings and network adapter information.
+The IPv4 address belongs to the private 10.0.0.0/8 address range, commonly used within internal networks, including mobile carrier networks.
 
-## 3. Network Connectivity
-Command:
-`ping 8.8.8.8`
+### Skills Practised
 
-Purpose:
-Tests connectivity to an external IP address.
+- Identifying network operators
+- Understanding mobile network technologies
+- Reading signal strength measurements
+- Identifying IPv4 addresses
+- Understanding private IP addressing
 
-## 4. DNS Troubleshooting
-Command:
-`nslookup google.com`
+### Exercise Status
 
-Purpose:
-Checks whether DNS can resolve a domain name.
-
-## 5. Disk Information
-Command:
-`chkdsk`
-
-Purpose:
-Checks a disk for file-system errors. Some repair operations require administrator permissions.
-
-## 6. Task Management
-Tool:
-Task Manager
-
-Purpose:
-Identifies applications consuming excessive CPU, memory and disk resources.
-
-## 7. Lab Evidence
-For each exercise, record:
-- Command or tool used.
-- Expected result.
-- Actual result.
-- Problem identified.
-- Recommended solution.
-
-## Skills Demonstrated
-- Windows Administration
-- Command Line Fundamentals
-- Network Diagnostics
-- System Troubleshooting
-- Technical Reporting
-
-**Important:** These exercises are planned practical activities. Results must be tested and recorded on a Windows computer before claiming they have been completed.
+Completed on Android mobile device.
