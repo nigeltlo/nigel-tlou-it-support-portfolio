@@ -43,7 +43,21 @@ The actual public IP address was deliberately excluded from this documentation f
 - Interpreting online network diagnostic information.
 - Documenting technical findings while protecting sensitive information.
 
-## 5. Conclusion
+## 50 000 . Technical Analysis
+
+The public IP lookup confirmed that the device was accessing the internet through a public IPv4 connection.
+
+The ISP was identified as Telkom, with South Africa reported as the associated country.
+
+No IPv6 address was detected by the lookup service during this test. Further testing would be required to determine whether IPv6 connectivity was unavailable or simply not detected by the website.
+
+The results demonstrate the difference between a device's private local network address and the public IP address used for internet communication.
+
+**Security Consideration:** Public IP information was excluded from this report to protect network privacy.
+
+**Troubleshooting Assessment:** The lookup successfully identified basic internet connection information, including the ISP, reported country and connection type.
+
+## 6. Conclusion
 
 The practical demonstrated how an online IP lookup service can identify public network information, including IP protocol availability, ISP, reported country and connection type.
 
