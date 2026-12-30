@@ -63,7 +63,15 @@ The server redirected the request to https://www.google.com/.
 
 ## Evidence
 
-Screenshots of the practical exercises are stored in this project's evidence folder.
+The following practical evidence is available:
+
+- GitHub HTTPS Connectivity Test (PDF)
+- DNS resolution test results
+- IPv4 and IPv6 address resolution
+- Network connectivity and ping diagnostics
+
+Evidence files are stored in this project's repository.
+
 
 ## Environment
 
