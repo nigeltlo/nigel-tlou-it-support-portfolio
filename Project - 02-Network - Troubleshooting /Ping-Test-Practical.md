@@ -37,8 +37,19 @@ The response times varied between 32.5 ms and 208.7 ms, showing that network lat
 - Reading and interpreting response times.
 - Understanding basic network latency.
 - Recording and documenting troubleshooting results.
+- General 
+- ### 5. Technical Analysis
 
-## 5. Conclusion
+The ping test successfully established communication between the Android device and Google's public DNS server at 8.8.8.8.
+
+- **100% successful replies:** All 61 packets received a response, indicating successful connectivity during the test.
+- **0% packet loss:** No packets were lost, suggesting a stable connection during this test period.
+- **Average latency of 45.0 ms:** The average round-trip response time was relatively low.
+- **Latency variation:** Response times ranged from 32.5 ms to 208.7 ms, indicating occasional fluctuations in network response time.
+
+**Troubleshooting interpretation:** The results suggest that basic IP connectivity was working successfully. However, a single successful ping test does not guarantee that every network service or application is functioning correctly.
+
+## 6. Conclusion
 
 The ping test confirmed successful connectivity to 8.8.8.8 during the test period, with 0% packet loss.
 
