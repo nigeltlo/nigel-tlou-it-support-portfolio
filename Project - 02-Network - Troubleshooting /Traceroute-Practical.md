@@ -39,9 +39,21 @@ Some network devices or mobile network providers may filter or restrict tracerou
 - Reading network response times.
 - Investigating network paths.
 - Recognising possible network filtering.
-- Recording and analysing troubleshooting results.
+- Recording and analysing troubleshooting results.u
+- 
+## 5. Technical Analysis
 
-## 5. Conclusion
+The first responding hop was identified as `172.17.39.1`, which is within the private IPv4 address range.
+
+The response time of 39.0 ms represents the measured time for that hop to respond to the traceroute probe.
+
+The lack of visible responses from hops 2–13 may be caused by network filtering, firewall restrictions, or devices configured not to respond to traceroute probes.
+
+**Troubleshooting Assessment:** The test successfully identified the first responding network hop. However, the complete route to google.com could not be established from the available results.
+
+**Recommended Further Investigation:** Repeat the traceroute test using a different network or diagnostic method and compare the results.
+
+## 6. Conclusion
 
 The practical demonstrated how traceroute can be used to investigate the path towards a remote destination.
 
