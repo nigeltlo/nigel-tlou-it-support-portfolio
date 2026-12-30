@@ -91,7 +91,22 @@ The objective of this practical was to understand how the Domain Name System (DN
 
 **Finding:** Successfully performed a reverse DNS lookup to retrieve a hostname associated with an IP address.
 
-## 4. Skills Practised
+## 5. Technical Analysis
+
+The DNS practical demonstrated how different DNS record types support network communication and domain services.
+
+- **A and AAAA records:** Demonstrated how domain names resolve to IPv4 and IPv6 addresses.
+- **CNAME record:** The query returned NOERROR, but no CNAME answer was displayed. This means no CNAME result was returned in the displayed response.
+- **MX record:** Identified an email-related DNS response containing smtp.google.com.
+- **NS records:** Identified four nameservers associated with google.com.
+- **TXT record:** Retrieved a text-based domain verification value.
+- **PTR record:** Demonstrated reverse DNS resolution by retrieving a hostname associated with an IP address.
+
+**Troubleshooting interpretation:** DNS lookup results help IT Support technicians investigate domain resolution problems, identify DNS configuration information and understand how network services locate servers.
+
+The results represent observations from the test date and may change as DNS records are updated. 
+
+## 6. Skills Practised
 
 - Understanding IPv4 and IPv6 addressing.
 - Performing DNS record lookups.
