@@ -40,6 +40,17 @@ Additional observations:
 - Reading and recording IP addresses.
 - Using Android network diagnostic tools.
 - Recording network troubleshooting findings.
+- 
+## 6. Technical Analysis
 
-## 6. Conclusion
+The scan identified two distinct IP addresses on the local network.
+
+- 192.168.43.1 was identified as the network gateway.
+- 192.168.43.184 was assigned to the Android device used for testing.
+- Both devices appeared within the same apparent local network address range.
+- The scan displayed multiple additional entries associated with each device. These were not treated as separate confirmed physical devices.
+- MAC address and subnet information were unavailable in the application results.
+
+**Technical Observation:** The gateway provides the connection between the local network and external networks, while the device IP identifies the Android phone within the local network.
+## 7. Conclusion
 The LAN scan successfully identified two devices on the scanned network. This practical provided hands-on experience with local network discovery and basic device identification.
